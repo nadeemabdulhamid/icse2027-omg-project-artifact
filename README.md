@@ -73,10 +73,10 @@ This corresponds more closely to an instructor's/student's approach for working 
 - Download `omg-backend-repo.git.tar.gz` from [https://doi.org/10.5281/zenodo.25639883](https://doi.org/10.5281/zenodo.25639883).
 - Extract the gzipped/tar file, then  `git clone omg-backend-repo.git omg-backend`.
 - Open the `omg-backend` folder in VS Codium/Code.
-- Create a `lib` directory within it.
-    - Add the `omg-project.jar` and JUnit JAR to the `lib/` directory. (Download the latest (top) version of JUnit JAR library by going to [MVN Repository](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-console-standalone); click the little “jar” button after the “Files” line.
+- Create a `lib` directory within it. 
+    - Add the [`omg-project.jar`](https://doi.org/10.5281/zenodo.25639883) and JUnit JAR libraries to the `lib/` directory. (Download the latest version of the JUnit JAR library by going to [MVN Repository](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-console-standalone); click the little “jar” button after the “Files” line.
 
     At this point, the directory contents should be similar to the containerized setup described above. Follow the usage steps above to run the application and switch branches.
 
-    
+
 
