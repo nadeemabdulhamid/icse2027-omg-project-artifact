@@ -58,6 +58,15 @@ This should present a workspace in VS Code with the following initial directory 
 
 - Explore different stages of the code by switching branches: From the *Source Control* pane, choose `Checkout to...` from the `...` dropdown menu next to *Changes*. Select a branch (again, refer to Table 1 and Figure 2 and corresponding discussion of Section III in the paper) and inspect/run the resulting code changes in the *Explorer* view. (The `main` method relocates to `Main.java`.) Be sure to restart the server after changing branches for updated functionality to be reflected in the browser. 
 
+- For a complete reference implementation, replace the cnotents of `main` with the following:
+
+    ```java
+    OMGServer omgServer = new OMGServer();
+    OMGStore omgStore = new OMGStore(omgServer);
+    omgServer.start();
+    ```
+
+
 ### Setup (manual)
 
 This corresponds more closely to an instructor's/student's approach for working with the framework.
